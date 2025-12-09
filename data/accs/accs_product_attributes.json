@@ -1,0 +1,275 @@
+[
+    {
+        "attribute": {
+            "is_html_allowed_on_front": false,
+            "used_for_sort_by": "0",
+            "is_filterable": 1,
+            "is_filterable_in_search": true,
+            "position": 0,
+            "is_searchable": 1,
+            "is_visible_in_advanced_search": "1",
+            "is_comparable": true,
+            "is_used_for_promo_rules": true,
+            "is_visible_on_front": 1,
+            "used_in_product_listing": "0",
+            "attribute_code": "construction_phase",
+            "frontend_input": "multiselect",
+            "is_required": false,
+            "options": [],
+            "default_frontend_label": "Construction Phase",
+            "is_unique": "0"
+        }
+    },
+    {
+        "attribute": {
+            "is_html_allowed_on_front": false,
+            "used_for_sort_by": "0",
+            "is_filterable": 1,
+            "is_filterable_in_search": true,
+            "position": 0,
+            "is_searchable": 1,
+            "is_visible_in_advanced_search": "1",
+            "is_comparable": true,
+            "is_used_for_promo_rules": true,
+            "is_visible_on_front": 1,
+            "used_in_product_listing": "0",
+            "attribute_code": "quality_tier",
+            "frontend_input": "select",
+            "is_required": false,
+            "options": [],
+            "default_frontend_label": "Quality Tier",
+            "is_unique": "0"
+        }
+    },
+    {
+        "attribute": {
+            "is_html_allowed_on_front": false,
+            "used_for_sort_by": "0",
+            "is_filterable": 1,
+            "is_filterable_in_search": true,
+            "position": 0,
+            "is_searchable": 1,
+            "is_visible_in_advanced_search": "1",
+            "is_comparable": true,
+            "is_used_for_promo_rules": true,
+            "is_visible_on_front": 1,
+            "used_in_product_listing": "0",
+            "attribute_code": "brand",
+            "frontend_input": "select",
+            "is_required": false,
+            "options": [],
+            "default_frontend_label": "Brand",
+            "is_unique": "0"
+        }
+    },
+    {
+        "attribute": {
+            "is_html_allowed_on_front": false,
+            "used_for_sort_by": "0",
+            "is_filterable": true,
+            "is_filterable_in_search": true,
+            "position": 0,
+            "is_searchable": "1",
+            "is_visible_in_advanced_search": "1",
+            "is_comparable": true,
+            "is_used_for_promo_rules": true,
+            "is_visible_on_front": 1,
+            "used_in_product_listing": "0",
+            "attribute_code": "uom",
+            "frontend_input": "select",
+            "is_required": false,
+            "options": [],
+            "default_frontend_label": "Unit of Measure",
+            "is_unique": "0"
+        }
+    },
+    {
+        "attribute": {
+            "is_html_allowed_on_front": false,
+            "used_for_sort_by": "0",
+            "is_filterable": 1,
+            "is_filterable_in_search": true,
+            "position": 0,
+            "is_searchable": 1,
+            "is_visible_in_advanced_search": "1",
+            "is_comparable": true,
+            "is_used_for_promo_rules": true,
+            "is_visible_on_front": 1,
+            "used_in_product_listing": "0",
+            "attribute_code": "deck_compatible",
+            "frontend_input": "boolean",
+            "is_required": false,
+            "options": [],
+            "default_frontend_label": "Deck Compatible",
+            "is_unique": "0"
+        }
+    },
+    {
+        "attribute": {
+            "is_html_allowed_on_front": false,
+            "used_for_sort_by": "0",
+            "is_filterable": 1,
+            "is_filterable_in_search": true,
+            "position": 0,
+            "is_searchable": 1,
+            "is_visible_in_advanced_search": "1",
+            "is_comparable": true,
+            "is_used_for_promo_rules": true,
+            "is_visible_on_front": 1,
+            "used_in_product_listing": "0",
+            "attribute_code": "deck_shape",
+            "frontend_input": "multiselect",
+            "is_required": false,
+            "options": [],
+            "default_frontend_label": "Deck Shape",
+            "is_unique": "0"
+        }
+    },
+    {
+        "attribute": {
+            "is_html_allowed_on_front": false,
+            "used_for_sort_by": "0",
+            "is_filterable": 1,
+            "is_filterable_in_search": true,
+            "position": 0,
+            "is_searchable": 1,
+            "is_visible_in_advanced_search": "1",
+            "is_comparable": true,
+            "is_used_for_promo_rules": true,
+            "is_visible_on_front": 1,
+            "used_in_product_listing": "0",
+            "attribute_code": "deck_material_type",
+            "frontend_input": "select",
+            "is_required": false,
+            "options": [],
+            "default_frontend_label": "Deck Material Type",
+            "is_unique": "0"
+        }
+    },
+    {
+        "attribute": {
+            "is_html_allowed_on_front": false,
+            "used_for_sort_by": "0",
+            "is_filterable": 1,
+            "is_filterable_in_search": true,
+            "position": 0,
+            "is_searchable": 1,
+            "is_visible_in_advanced_search": "1",
+            "is_comparable": true,
+            "is_used_for_promo_rules": true,
+            "is_visible_on_front": 1,
+            "used_in_product_listing": "0",
+            "attribute_code": "package_tier",
+            "frontend_input": "multiselect",
+            "is_required": false,
+            "options": [],
+            "default_frontend_label": "Package Tier",
+            "is_unique": "0"
+        }
+    },
+    {
+        "attribute": {
+            "is_html_allowed_on_front": false,
+            "used_for_sort_by": "0",
+            "is_filterable": 1,
+            "is_filterable_in_search": true,
+            "position": 0,
+            "is_searchable": 1,
+            "is_visible_in_advanced_search": "1",
+            "is_comparable": true,
+            "is_used_for_promo_rules": true,
+            "is_visible_on_front": 1,
+            "used_in_product_listing": "0",
+            "attribute_code": "room_category",
+            "frontend_input": "multiselect",
+            "is_required": false,
+            "options": [],
+            "default_frontend_label": "Room Category",
+            "is_unique": "0"
+        }
+    },
+    {
+        "attribute": {
+            "is_html_allowed_on_front": false,
+            "used_for_sort_by": "0",
+            "is_filterable": 1,
+            "is_filterable_in_search": true,
+            "position": 0,
+            "is_searchable": "1",
+            "is_visible_in_advanced_search": "1",
+            "is_comparable": true,
+            "is_used_for_promo_rules": true,
+            "is_visible_on_front": false,
+            "used_in_product_listing": "0",
+            "attribute_code": "store_velocity_category",
+            "frontend_input": "select",
+            "is_required": false,
+            "options": [],
+            "default_frontend_label": "Store Velocity",
+            "is_unique": "0"
+        }
+    },
+    {
+        "attribute": {
+            "is_html_allowed_on_front": false,
+            "used_for_sort_by": "0",
+            "is_filterable": 1,
+            "is_filterable_in_search": true,
+            "position": 0,
+            "is_searchable": "1",
+            "is_visible_in_advanced_search": "1",
+            "is_comparable": true,
+            "is_used_for_promo_rules": true,
+            "is_visible_on_front": false,
+            "used_in_product_listing": "0",
+            "attribute_code": "restock_priority",
+            "frontend_input": "select",
+            "is_required": false,
+            "options": [],
+            "default_frontend_label": "Restock Priority",
+            "is_unique": "0"
+        }
+    },
+    {
+        "attribute": {
+            "is_html_allowed_on_front": false,
+            "used_for_sort_by": "0",
+            "is_filterable": true,
+            "is_filterable_in_search": true,
+            "position": 0,
+            "is_searchable": "1",
+            "is_visible_in_advanced_search": "1",
+            "is_comparable": true,
+            "is_used_for_promo_rules": true,
+            "is_visible_on_front": false,
+            "used_in_product_listing": "0",
+            "attribute_code": "recommended_restock_quantity",
+            "frontend_input": "text",
+            "is_required": false,
+            "options": [],
+            "default_frontend_label": "Recommended Restock Qty",
+            "is_unique": "0"
+        }
+    },
+    {
+        "attribute": {
+            "is_html_allowed_on_front": false,
+            "used_for_sort_by": "0",
+            "is_filterable": true,
+            "is_filterable_in_search": true,
+            "position": 0,
+            "is_searchable": "1",
+            "is_visible_in_advanced_search": "1",
+            "is_comparable": true,
+            "is_used_for_promo_rules": true,
+            "is_visible_on_front": false,
+            "used_in_product_listing": "0",
+            "attribute_code": "typical_days_supply",
+            "frontend_input": "text",
+            "is_required": false,
+            "options": [],
+            "default_frontend_label": "Typical Days Supply",
+            "is_unique": "0"
+        }
+    }
+]

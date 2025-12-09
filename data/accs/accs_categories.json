@@ -1,0 +1,736 @@
+{
+    "root_category": {
+        "name": "BuildRight",
+        "parent_id": 1,
+        "is_active": true,
+        "include_in_menu": false,
+        "customAttributes": [
+            {
+                "attributeCode": "is_anchor",
+                "value": "1"
+            }
+        ]
+    },
+    "categories": [
+        {
+            "category": {
+                "name": "Structural Materials",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 1,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "structural-materials"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Lumber",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 2,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "lumber"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Plywood & Sheathing",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 3,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "plywood-sheathing"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Framing & Drywall",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 4,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "framing-drywall"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Metal Studs & Track",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 5,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "metal-studs-track"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Drywall",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 6,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "drywall"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Insulation",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 7,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "insulation"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Windows & Doors",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 8,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "windows-doors"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Windows",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 9,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "windows"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Doors",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 10,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "doors"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Fasteners & Hardware",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 11,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "fasteners-hardware"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Nails",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 12,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "nails"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Screws",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 13,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "screws"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Roofing",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 14,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "roofing"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Shingles",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 15,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "shingles"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Underlayment",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 16,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "underlayment"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Siding",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 17,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "siding"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Interior Finishes",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 18,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "interior-finishes"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Flooring",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 19,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "flooring"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Paint",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 20,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "paint"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Lighting",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 21,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "lighting"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Plumbing Fixtures",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 22,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "plumbing-fixtures"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Concrete & Foundation",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 23,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "concrete-foundation"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Electrical Systems",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 24,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "electrical-systems"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Wiring",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 25,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "wiring"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Devices",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 26,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "devices"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Panels",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 27,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "panels"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Plumbing Pipes & Fittings",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 28,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "plumbing-pipes-fittings"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Water Supply",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 29,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "water-supply"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Drain & Waste",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 30,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "drain-waste"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Fittings",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 31,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "fittings"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "HVAC Systems",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 32,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "hvac-systems"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Units",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 33,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "hvac-units"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Ductwork",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 34,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "ductwork"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Vents & Thermostats",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 35,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "vents-thermostats"
+                    }
+                ]
+            }
+        },
+        {
+            "category": {
+                "name": "Kitchen Appliances",
+                "parent_id": 0,
+                "is_active": true,
+                "position": 36,
+                "path": "",
+                "include_in_menu": true,
+                "customAttributes": [
+                    {
+                        "attributeCode": "is_anchor",
+                        "value": "1"
+                    },
+                    {
+                        "attribute_code": "url_key",
+                        "value": "kitchen-appliances"
+                    }
+                ]
+            }
+        }
+    ]
+}

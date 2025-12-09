@@ -1,0 +1,132 @@
+[
+    {
+        "attributeSetId": "Building Materials",
+        "attributeGroupId": 7,
+        "attributeCode": "construction_phase",
+        "sortOrder": 10,
+        "attribute_set_name": "Building Materials",
+        "attribute_group_name": "Product Details",
+        "attribute_code": "construction_phase",
+        "sort_order": 10
+    },
+    {
+        "attributeSetId": "Building Materials",
+        "attributeGroupId": 7,
+        "attributeCode": "quality_tier",
+        "sortOrder": 11,
+        "attribute_set_name": "Building Materials",
+        "attribute_group_name": "Product Details",
+        "attribute_code": "quality_tier",
+        "sort_order": 11
+    },
+    {
+        "attributeSetId": "Building Materials",
+        "attributeGroupId": 7,
+        "attributeCode": "brand",
+        "sortOrder": 12,
+        "attribute_set_name": "Building Materials",
+        "attribute_group_name": "Product Details",
+        "attribute_code": "brand",
+        "sort_order": 12
+    },
+    {
+        "attributeSetId": "Building Materials",
+        "attributeGroupId": 7,
+        "attributeCode": "uom",
+        "sortOrder": 13,
+        "attribute_set_name": "Building Materials",
+        "attribute_group_name": "Product Details",
+        "attribute_code": "uom",
+        "sort_order": 13
+    },
+    {
+        "attributeSetId": "Building Materials",
+        "attributeGroupId": 7,
+        "attributeCode": "deck_compatible",
+        "sortOrder": 14,
+        "attribute_set_name": "Building Materials",
+        "attribute_group_name": "Product Details",
+        "attribute_code": "deck_compatible",
+        "sort_order": 14
+    },
+    {
+        "attributeSetId": "Building Materials",
+        "attributeGroupId": 7,
+        "attributeCode": "deck_shape",
+        "sortOrder": 15,
+        "attribute_set_name": "Building Materials",
+        "attribute_group_name": "Product Details",
+        "attribute_code": "deck_shape",
+        "sort_order": 15
+    },
+    {
+        "attributeSetId": "Building Materials",
+        "attributeGroupId": 7,
+        "attributeCode": "deck_material_type",
+        "sortOrder": 16,
+        "attribute_set_name": "Building Materials",
+        "attribute_group_name": "Product Details",
+        "attribute_code": "deck_material_type",
+        "sort_order": 16
+    },
+    {
+        "attributeSetId": "Building Materials",
+        "attributeGroupId": 7,
+        "attributeCode": "package_tier",
+        "sortOrder": 17,
+        "attribute_set_name": "Building Materials",
+        "attribute_group_name": "Product Details",
+        "attribute_code": "package_tier",
+        "sort_order": 17
+    },
+    {
+        "attributeSetId": "Building Materials",
+        "attributeGroupId": 7,
+        "attributeCode": "room_category",
+        "sortOrder": 18,
+        "attribute_set_name": "Building Materials",
+        "attribute_group_name": "Product Details",
+        "attribute_code": "room_category",
+        "sort_order": 18
+    },
+    {
+        "attributeSetId": "Building Materials",
+        "attributeGroupId": 7,
+        "attributeCode": "store_velocity_category",
+        "sortOrder": 19,
+        "attribute_set_name": "Building Materials",
+        "attribute_group_name": "Product Details",
+        "attribute_code": "store_velocity_category",
+        "sort_order": 19
+    },
+    {
+        "attributeSetId": "Building Materials",
+        "attributeGroupId": 7,
+        "attributeCode": "restock_priority",
+        "sortOrder": 20,
+        "attribute_set_name": "Building Materials",
+        "attribute_group_name": "Product Details",
+        "attribute_code": "restock_priority",
+        "sort_order": 20
+    },
+    {
+        "attributeSetId": "Building Materials",
+        "attributeGroupId": 7,
+        "attributeCode": "recommended_restock_quantity",
+        "sortOrder": 21,
+        "attribute_set_name": "Building Materials",
+        "attribute_group_name": "Product Details",
+        "attribute_code": "recommended_restock_quantity",
+        "sort_order": 21
+    },
+    {
+        "attributeSetId": "Building Materials",
+        "attributeGroupId": 7,
+        "attributeCode": "typical_days_supply",
+        "sortOrder": 22,
+        "attribute_set_name": "Building Materials",
+        "attribute_group_name": "Product Details",
+        "attribute_code": "typical_days_supply",
+        "sort_order": 22
+    }
+]

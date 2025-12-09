@@ -1,0 +1,21 @@
+{
+    "name": "magentoese/vertical-data-buildright",
+    "version": "1.0.0",
+    "description": "BuildRight vertical data pack for Adobe Commerce",
+    "type": "magento2-module",
+    "require": {
+        "magento/framework": "*",
+        "magentoese/module-data-install": "*"
+    },
+    "license": [
+        "GNU General Public License (GPL)"
+    ],
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "MagentoEse\\VerticalDataBuildRight\\": ""
+        }
+    }
+}
